@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Haybridge Careers and Opportunities</title>
 <meta name="claude:search" content="A school careers website listing upcoming jobs, apprenticeships, colleges, universities and open days for students, parents and staff, filterable by year group. It also has a local labour market information page for Worcestershire and Dudley with sector bar charts and key employers. Sky teal and slate grey design in the style of the school website, with a dashed pathway line from Year 7 to a career. Includes a post-16 options guide explaining level 2 Foundation and Occupational Certificates and the level 3 VAAT routes: V Levels, apprenticeships, A Levels and T Levels, a Unifrog sign-in guide for students and parents, plus a post-18 options guide covering university, degree apprenticeships, work, student finance and studying abroad, like a school careers hub or opportunities board.">
+<link rel="icon" type="image/svg+xml" href="img/careers-icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
 <style>
@@ -28,25 +29,25 @@ button,input{font:inherit}:focus-visible{outline:3px solid var(--accent);outline
 .strip{background:var(--teal);color:#0f2a33;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.03em}
 .strip .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:8px}
 .strip a{text-decoration:none}.strip a:hover{text-decoration:underline}
-header{background:var(--slate);color:#fff}
+header{background:#1b6f8a;color:#fff}
 .top{display:flex;align-items:center;gap:14px;padding:16px 0 8px}
 .logo{display:flex;align-items:center;gap:16px;text-decoration:none;flex-wrap:wrap}
 .logo img{display:block;height:auto;max-width:100%}
-.cl{border-left:3px solid var(--teal);padding-left:16px}
-.cl b{display:block;font-size:26px;line-height:1;text-transform:uppercase}
-.cl small{display:block;color:#bfe6f2;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-top:5px}
+.cl b{display:block;font-size:28px;line-height:1;text-transform:uppercase}
+.cl b span{display:block;color:#ffc247;letter-spacing:.22em;font-size:19px;margin-top:4px}
+.cl small{display:block;color:#e3f4f9;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-top:5px}
 nav{display:flex;gap:4px;padding-bottom:10px}
 nav a{padding:10px 14px;text-decoration:none;font-size:15px;font-weight:600;text-transform:uppercase;white-space:nowrap;min-height:44px;display:flex;align-items:center;border-bottom:3px solid transparent}
 nav a:hover{border-bottom-color:#ffffff80}
-nav a[aria-current]{border-bottom-color:var(--teal);color:#fff}
+nav a[aria-current]{border-bottom-color:#ffc247;color:#fff}
 </style>
 <div class="strip"><div class="wrap"><span>Haybridge High School · Careers and opportunities</span><a href="https://haybridge.worcs.sch.uk/">Back to the school website</a></div></div>
 <header>
   <div class="wrap">
     <div class="top">
       <a class="logo" href="#" aria-label="Haybridge High School Careers home">
-        <img src="img/haybridge-logo.png" alt="Haybridge High School" width="229" height="71">
-        <span class="cl"><b>Careers</b><small>Your future, your pathway</small></span>
+        <img src="img/careers-mark.svg" alt="" width="84" height="84">
+        <span class="cl"><b>Haybridge <span>Careers</span></b><small>Your future, your pathway</small></span>
       </a>
     </div>
     <nav class="scroll" id="nav"></nav>
@@ -421,7 +422,7 @@ main{padding:32px 0 56px}
 <style>
 footer{background:var(--slate);color:#eef1f3;padding:22px 0;font-size:15px;border-top:6px solid var(--teal)}
 </style>
-<footer><div class="wrap">Haybridge Careers. Spotted an opportunity we should share? Tell the careers lead.</div></footer>
+<footer><div class="wrap"><img src="img/haybridge-logo.png" alt="Haybridge High School" width="229" height="71" style="display:block;max-width:100%;height:auto;margin-bottom:12px">Haybridge Careers. Spotted an opportunity we should share? Tell the careers lead.</div></footer>
 
 <script src="data/opportunities.js"></script>
 <script>
