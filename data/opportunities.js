@@ -22,6 +22,19 @@
 window.OPPORTUNITIES = [
   {
     section: "college",
+    title: "Halesowen College Open Day",
+    provider: "Halesowen College",
+    type: "Open day",
+    audience: ["Year 11", "Year 12", "Year 13", "Parents"],
+    date: "2027-01-16",
+    time: "10:00–14:00",
+    location: "Halesowen College, Halesowen",
+    summary: "Find out about the courses on offer at Halesowen College. Book your place on the college website.",
+    link: "https://www.halesowen.ac.uk/openevents",
+    added: "2027-01-01"
+  },
+  {
+    section: "college",
     title: "Dudley College Open Day",
     provider: "Dudley College of Technology",
     type: "Open day",
