@@ -21,6 +21,19 @@
 
 window.OPPORTUNITIES = [
   {
+    section: "college",
+    title: "Dudley College Open Day",
+    provider: "Dudley College of Technology",
+    type: "Open day",
+    audience: ["Year 11", "Year 12", "Year 13", "Parents"],
+    date: "2027-01-16",
+    time: "10:00–14:00",
+    location: "Dudley College of Technology, Dudley",
+    summary: "Find out about college courses and apprenticeships and explore your career options, for school leavers and adults. Free courses are available for some adults (eligibility criteria apply). Check the college website before you go, as you may be asked to register.",
+    link: "https://dudleycol.ac.uk/school-leaver/events/",
+    added: "2027-01-01"
+  },
+  {
     section: "apprenticeships",
     title: "Mazak Apprenticeship Open Evening",
     provider: "Yamazaki Mazak UK",
